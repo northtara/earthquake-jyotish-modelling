@@ -45,3 +45,4 @@ hip_main.dat
 # Keep data directory but not its contents
 data/*
 !data/.gitkeep
+earthquakes_1900_2025_min0.csv
